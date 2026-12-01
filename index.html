@@ -1,0 +1,1171 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dreamworth — Win a £7 Million House on East Road</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#14213D; --ink-2:#23335A; --gold:#F2B705; --gold-soft:#FFE9A8;
+  --mist:#EEF1F7; --line:#D8DEEA; --white:#FFFFFF; --text:#14213D; --muted:#5B6782;
+  --ok:#1F8A5B; --bg:#F6F7FB; --card:#FFFFFF;
+  --display:"Bricolage Grotesque", "Arial Black", system-ui, sans-serif;
+  --body:"Manrope", "Segoe UI", system-ui, sans-serif;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){ :root:not([data-theme="light"]){
+  --bg:#0E1628; --card:#16213A; --mist:#1C2A48; --line:#2A3A5E; --text:#EEF1F7; --muted:#A3AECA; --white:#16213A;
+}}
+:root[data-theme="dark"]{ --bg:#0E1628; --card:#16213A; --mist:#1C2A48; --line:#2A3A5E; --text:#EEF1F7; --muted:#A3AECA; --white:#16213A; }
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--text);font-family:var(--body);font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+
+/* header */
+.top{background:#14213D;color:#fff;position:sticky;top:env(safe-area-inset-top,0px);z-index:30}
+.top .wrap{display:flex;align-items:center;gap:20px;height:80px;position:relative}
+.logo{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:block;line-height:0}
+.logo img{height:68px;width:auto}
+@media (max-width:480px){.logo img{height:60px}}
+.logo i{width:26px;height:26px;border-radius:50%;background:var(--gold);display:inline-block;position:relative}
+.logo i::after{content:"";position:absolute;inset:7px;border-radius:50%;background:#14213D}
+.nav{display:flex;gap:18px;margin-left:0;font-size:14px;font-weight:600}
+.nav a{text-decoration:none;opacity:.85}.nav a:hover{opacity:1}
+.basket{margin-left:auto;background:transparent;border:1.5px solid rgba(255,255,255,.35);color:#fff;border-radius:999px;padding:8px 14px;display:flex;gap:8px;align-items:center;font-weight:700;font-size:14px}
+.basket b{background:var(--gold);color:#14213D;border-radius:999px;min-width:22px;height:22px;display:grid;place-items:center;font-size:12px}
+@media (max-width:760px){.nav{display:none}}
+
+.countbar{background:var(--gold);color:#14213D;text-align:center;font-weight:700;font-size:14px;padding:8px 12px}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:12px;padding:15px 28px;font-weight:800;font-size:16px;text-decoration:none;transition:transform .12s ease}
+.btn:active{transform:scale(.98)}
+.btn-gold{background:var(--gold);color:#14213D}
+.btn-ink{background:#14213D;color:#fff}
+.btn-block{width:100%}
+
+/* hero — full-bleed media with text on top */
+.hero{position:relative;min-height:min(86vh,720px);display:flex;align-items:center;justify-content:center;text-align:center;color:#fff;overflow:hidden;background:#1A2747}
+.hero-bg{position:absolute;inset:0;z-index:0}
+.hero-bg video{position:absolute;inset:0}
+.hero-bg video,.hero-bg img{width:100%;height:100%;object-fit:cover;object-position:50% 45%}
+.hero-bg .fallback{position:absolute;inset:0;background:
+  radial-gradient(ellipse at 70% 30%,rgba(242,183,5,.35),transparent 55%),
+  radial-gradient(ellipse at 20% 80%,rgba(46,110,70,.55),transparent 60%),
+  linear-gradient(170deg,#3A5A48 0%,#23402F 45%,#16261C 100%)}
+.hero-bg .fallback span{position:absolute;right:20px;bottom:90px;font-size:13px;opacity:.55;font-weight:600}
+.hero::after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(10,16,32,.45) 0%,rgba(10,16,32,.2) 50%,rgba(10,16,32,.65) 100%)}
+.hero-inner{position:relative;z-index:2;padding:60px 20px 120px;max-width:900px}
+.hero .kicker{font-size:clamp(18px,2.4vw,26px);font-weight:500;margin:0 0 6px;text-shadow:0 2px 12px rgba(0,0,0,.35)}
+.hero h1{font-family:var(--display);font-weight:800;font-size:clamp(34px,5.6vw,68px);line-height:1;letter-spacing:-.02em;margin:0 0 28px;text-shadow:0 3px 18px rgba(0,0,0,.4)}
+.hero .btn-gold{padding:17px 54px;border-radius:999px;font-size:17px;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.hero-pills{position:absolute;z-index:2;left:50%;bottom:28px;transform:translateX(-50%);display:flex;gap:4px;background:rgba(20,33,61,.55);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-radius:999px;padding:5px;max-width:calc(100% - 24px);overflow-x:auto}
+.hero-pills button,.hero-pills a{background:transparent;border:0;color:#fff;font-weight:700;font-size:14px;padding:10px 18px;border-radius:999px;white-space:nowrap;text-decoration:none}
+.hero-pills .on{background:var(--gold);color:#14213D}
+.hero-pills small{opacity:.7;font-weight:600}
+.ph{width:100%;height:100%;display:grid;place-items:center;color:rgba(255,255,255,.55);font-weight:600;font-size:15px;text-align:center;padding:20px;border:2px dashed rgba(255,255,255,.18);border-radius:inherit}
+.ph.light{color:var(--muted);border-color:var(--line);background:var(--mist)}
+
+/* tabs of prize */
+.tabs{display:flex;gap:8px;margin:28px 0 18px;flex-wrap:wrap}
+.tab{border:1.5px solid var(--line);background:var(--card);color:var(--text);border-radius:999px;padding:9px 18px;font-weight:700;font-size:14px}
+.tab[aria-selected="true"]{background:#14213D;color:#fff;border-color:#14213D}
+.gallery{display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:180px 180px;gap:10px}
+.gallery>div{border-radius:14px;overflow:hidden}
+.gallery>div:first-child{grid-row:span 2}
+@media (max-width:760px){.gallery{grid-template-columns:1fr 1fr;grid-template-rows:200px 120px 120px}.gallery>div:first-child{grid-column:span 2;grid-row:auto}}
+
+section{padding:56px 0}
+h2{font-family:var(--display);font-weight:800;font-size:clamp(28px,4vw,42px);line-height:1.05;letter-spacing:-.02em;margin:0 0 14px}
+h3{font-family:var(--display);font-weight:700;font-size:22px;margin:0 0 8px}
+.muted{color:var(--muted)}
+
+.facts{display:grid;grid-template-columns:repeat(5,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:16px;overflow:hidden;margin-top:22px}
+.facts div{background:var(--card);padding:18px}
+.facts strong{display:block;font-family:var(--display);font-size:26px;font-weight:800}
+.facts span{color:var(--muted);font-size:14px}
+@media (max-width:760px){.facts{grid-template-columns:1fr 1fr}.facts div:last-child{grid-column:span 2}}
+
+.split{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:center}
+@media (max-width:860px){.split{grid-template-columns:1fr}}
+.valuebox{background:#14213D;color:#fff;border-radius:20px;padding:28px}
+.valuebox .big{font-family:var(--display);font-weight:800;font-size:52px;line-height:1;color:var(--gold)}
+.perks{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.perk{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+.perk .ico{width:42px;height:42px;border-radius:12px;background:var(--gold-soft);display:grid;place-items:center;font-size:22px;margin-bottom:12px}
+@media (max-width:760px){.perks{grid-template-columns:1fr}}
+.earlybird{display:grid;grid-template-columns:minmax(0,1.1fr) 1fr;gap:26px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px}
+.earlybird .ph{aspect-ratio:1;border-radius:14px}
+.eb-card{position:relative;margin:0;border-radius:16px;overflow:hidden;aspect-ratio:4/3;background:#0E1628;container-type:inline-size}
+.eb-img{position:absolute;inset:0;background:linear-gradient(180deg,#9FB4C7 0%,#C9D3DC 45%,#5E6B78 70%,#2B323A 100%)}
+.eb-img img{width:100%;height:100%;object-fit:cover;object-position:50% 60%}
+.eb-img::after{content:"";position:absolute;inset:0 0 auto 0;height:45%;background:linear-gradient(180deg,rgba(0,0,0,.35),transparent)}
+.eb-ph{position:absolute;left:0;right:0;top:62%;text-align:center;color:rgba(255,255,255,.75);font-weight:700;font-size:14px}
+.eb-amount{position:absolute;left:0;right:0;top:2%;text-align:center;font-family:var(--display);font-weight:800;color:#FFD400;font-size:clamp(32px,15cqw,124px);line-height:1;letter-spacing:-.03em;white-space:nowrap;text-shadow:0 3px 18px rgba(0,0,0,.35);z-index:1}
+.eb-card figcaption{position:absolute;left:0;right:0;bottom:0;padding:26px 14px 12px;text-align:center;color:#fff;font-weight:800;font-size:clamp(13px,3.4cqw,18px);background:linear-gradient(180deg,transparent,rgba(0,0,0,.7))}
+@media (max-width:700px){.earlybird{grid-template-columns:1fr}}
+.stamp{display:inline-block;background:var(--gold);color:#14213D;font-weight:800;font-size:13px;border-radius:6px;padding:4px 10px;margin-bottom:10px}
+
+.legal{font-size:13px;color:var(--muted);line-height:1.6}
+footer{background:#14213D;color:#C9D1E4;padding:44px 0 30px;font-size:14px;margin-top:40px}
+footer .cols{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+footer h4{color:#fff;font-family:var(--display);margin:0 0 10px;font-size:16px}
+footer a{display:block;text-decoration:none;padding:3px 0;opacity:.8}
+footer .note{border-top:1px solid rgba(255,255,255,.12);margin-top:30px;padding-top:18px;font-size:12.5px;opacity:.75}
+@media (max-width:760px){footer .cols{grid-template-columns:1fr 1fr}}
+
+/* ENTER PAGE */
+.enter-head{background:#14213D;color:#fff;padding:34px 0 80px;text-align:center}
+.enter-head h1{font-family:var(--display);font-weight:800;font-size:clamp(30px,5vw,54px);line-height:1;letter-spacing:-.02em;margin:0 auto 10px;max-width:18ch}
+.method{display:inline-flex;background:rgba(255,255,255,.1);border-radius:14px;padding:5px;margin-top:22px;gap:4px;flex-wrap:wrap;justify-content:center}
+.method button{background:transparent;border:0;color:#fff;padding:11px 18px;border-radius:10px;font-weight:700;font-size:15px}
+.method button[aria-selected="true"]{background:var(--gold);color:#14213D}
+.enter-body{margin-top:-52px}
+.offer{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 16px;display:flex;gap:10px;align-items:center;font-weight:600;font-size:14px;margin-bottom:18px}
+
+/* ticket bundles — the signature element */
+.tickets{display:grid;gap:14px}
+.ticket{display:grid;grid-template-columns:1fr auto;background:var(--card);border-radius:16px;position:relative;border:1.5px solid var(--line);overflow:visible}
+.ticket .main{padding:20px 22px;display:flex;align-items:center;gap:18px}
+.ticket .entries{font-family:var(--display);font-weight:800;font-size:40px;line-height:1;letter-spacing:-.02em}
+.ticket .entries small{display:block;font-family:var(--body);font-size:13px;font-weight:700;color:var(--muted);letter-spacing:0;margin-top:4px}
+.ticket .per{font-size:13px;color:var(--muted)}
+.ticket .stub{border-left:2px dashed var(--line);padding:16px 20px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;min-width:170px;position:relative}
+.ticket .stub::before,.ticket .stub::after{content:"";position:absolute;left:-12px;width:22px;height:22px;border-radius:50%;background:var(--bg);border:1.5px solid var(--line)}
+.ticket .stub::before{top:-12px;clip-path:inset(50% 0 0 0)}
+.ticket .stub::after{bottom:-12px;clip-path:inset(0 0 50% 0)}
+.price{font-family:var(--display);font-weight:800;font-size:28px;line-height:1}
+.was{text-decoration:line-through;color:var(--muted);font-size:15px;font-weight:600;margin-right:6px}
+.ticket.best{border-color:var(--gold);box-shadow:0 0 0 3px var(--gold-soft)}
+.flag{position:absolute;top:-11px;left:18px;background:var(--gold);color:#14213D;font-size:12px;font-weight:800;border-radius:999px;padding:3px 10px}
+.add{background:#14213D;color:#fff;border:0;border-radius:10px;padding:11px 18px;font-weight:800;width:100%}
+.add.added{background:var(--ok)}
+@media (max-width:560px){
+  .ticket{grid-template-columns:1fr}
+  .ticket .stub{border-left:0;border-top:2px dashed var(--line);flex-direction:row;justify-content:space-between;min-width:0}
+  .ticket .stub::before,.ticket .stub::after{display:none}
+  .add{width:auto}
+}
+.subs{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.sub{background:var(--card);border:1.5px solid var(--line);border-radius:16px;padding:22px;display:flex;flex-direction:column;gap:12px;position:relative}
+.sub ul{list-style:none;padding:0;margin:0;display:grid;gap:8px;font-size:14px}
+.sub li{display:flex;gap:8px}
+.sub li::before{content:"✓";color:var(--ok);font-weight:800}
+.bonus{background:var(--gold-soft);color:#14213D;border-radius:10px;padding:10px 12px;font-size:13.5px;font-weight:600}
+.postal{background:var(--card);border:1.5px solid var(--line);border-radius:16px;padding:26px}
+.postal ol{padding-left:20px;margin:12px 0}
+.postal li{margin-bottom:8px}
+.address{background:var(--mist);border-radius:12px;padding:16px;font-weight:600;line-height:1.7}
+.charity{display:flex;gap:16px;align-items:center;margin:26px 0 12px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.charity .ph{width:90px;height:56px;border-radius:8px;font-size:11px;padding:4px}
+
+/* gallery carousel */
+.carousel .stage{position:relative;aspect-ratio:1170/765;border-radius:16px;overflow:hidden;background:#0E1628;touch-action:pan-y}
+.carousel .stage img{width:100%;height:100%;object-fit:cover;transition:opacity .25s}
+.arrow{position:absolute;top:50%;transform:translateY(-50%);width:52px;height:52px;border-radius:50%;border:0;background:rgba(255,255,255,.92);color:#14213D;font-size:34px;line-height:1;display:grid;place-items:center;padding-bottom:4px;box-shadow:0 4px 16px rgba(0,0,0,.25)}
+.arrow.prev{left:14px}.arrow.next{right:14px}
+.arrow:hover{background:var(--gold)}
+.counter{position:absolute;right:14px;bottom:14px;background:rgba(20,33,61,.75);color:#fff;font-weight:700;font-size:13px;border-radius:999px;padding:5px 12px}
+.thumbs{display:flex;gap:8px;overflow-x:auto;margin-top:10px;padding-bottom:6px;scroll-snap-type:x mandatory}
+.thumbs button{flex:none;width:96px;aspect-ratio:3/2;border-radius:10px;overflow:hidden;border:2.5px solid transparent;padding:0;opacity:.6;scroll-snap-align:start;background:var(--mist)}
+.thumbs button img{width:100%;height:100%;object-fit:cover}
+.thumbs button[aria-current="true"]{border-color:var(--gold);opacity:1}
+@media (max-width:560px){.arrow{width:40px;height:40px;font-size:26px}.thumbs button{width:72px}}
+/* hero modes: tour (video) / gallery (photos) / plans */
+.hero-gal,.hero-plans{position:absolute;inset:0;z-index:2;display:none;background:#0E1628}
+.hero[data-mode="gallery"] .hero-gal{display:block}
+.hero[data-mode="plans"] .hero-plans{display:grid;place-items:center;padding:20px 20px 90px;background:#fff}
+.hero-plans img{position:absolute;left:16px;top:16px;width:calc(100% - 32px);height:calc(100% - 100px);object-fit:contain}
+.hero[data-mode="plans"] .hero-plans .ph{max-width:520px;height:260px}
+.hero[data-mode="gallery"] .hero-inner,.hero[data-mode="plans"] .hero-inner{display:none}
+.hero[data-mode="gallery"]::after,.hero[data-mode="plans"]::after{display:none}
+.hero-gal{touch-action:pan-y}
+.hero-gal img{width:100%;height:100%;object-fit:cover;-webkit-user-drag:none;user-select:none}
+.hero-gal::after{content:"";position:absolute;inset:auto 0 0 0;height:140px;background:linear-gradient(180deg,transparent,rgba(10,16,32,.55));pointer-events:none}
+.hero-gal .arrow{z-index:3}
+.hero-gal .counter{top:18px;bottom:auto;right:18px;z-index:3}
+.hero-pills{z-index:4}
+.pill-enter{display:none!important}
+.hero[data-mode="gallery"] .pill-enter,.hero[data-mode="plans"] .pill-enter{display:inline-block!important;background:var(--gold)!important;color:#14213D!important}
+/* RULES */
+.rules-head{background:#14213D;color:#fff;padding:26px 0 40px}
+.rules-head h1{font-family:var(--display);font-weight:800;font-size:clamp(28px,4.5vw,46px);letter-spacing:-.02em;line-height:1.05;margin:4px 0 10px}
+.eyebrow{color:var(--gold);font-weight:800;font-size:13px;text-transform:uppercase;letter-spacing:.08em;margin:14px 0 0}
+.muted-l{opacity:.8;margin:0}
+.back{background:rgba(255,255,255,.12);border:0;color:#fff;border-radius:999px;padding:7px 14px;font-weight:700;font-size:14px}
+.rules{display:grid;grid-template-columns:220px 1fr;gap:40px;padding-top:34px;padding-bottom:60px}
+.toc{position:sticky;top:calc(84px + env(safe-area-inset-top,0px));align-self:start;display:grid;gap:2px}
+.toc a{text-decoration:none;font-weight:600;font-size:14px;padding:8px 12px;border-radius:8px;color:var(--muted)}
+.toc a:hover{background:var(--mist);color:var(--text)}
+@media (max-width:820px){.rules{grid-template-columns:1fr}.toc{position:static;display:flex;overflow-x:auto;gap:6px}.toc a{white-space:nowrap;background:var(--card);border:1px solid var(--line)}}
+.rules-body h2{font-size:clamp(24px,3vw,30px);margin:34px 0 14px;scroll-margin-top:90px}
+.rules-body h2:first-child{margin-top:0}
+.rules details{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:10px}
+.rules summary{cursor:pointer;padding:15px 18px;font-weight:800;list-style:none;display:flex;justify-content:space-between;align-items:center}
+.rules summary::-webkit-details-marker{display:none}
+.rules summary::after{content:"+";font-size:22px;font-weight:600;color:var(--muted)}
+.rules details[open] summary::after{content:"–"}
+.rules details p{margin:0 18px 14px;color:var(--text);font-size:15px}
+.rtable{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.rtable div{display:grid;grid-template-columns:200px 1fr;gap:16px;padding:14px 18px;border-bottom:1px solid var(--line);font-size:15px}
+.rtable div:last-child{border-bottom:0}
+.rtable div:nth-child(odd){background:var(--mist)}
+@media (max-width:560px){.rtable div{grid-template-columns:1fr;gap:4px}}
+.mm{display:grid;grid-template-columns:1fr auto;gap:24px;align-items:center;background:linear-gradient(135deg,#14213D,#23335A);color:#fff;border-radius:20px;padding:28px}
+.mm p{opacity:.9;margin:0 0 10px}
+.mm-link{color:var(--gold);font-weight:800;text-decoration:none}
+.mm-num{text-align:center}
+.mm-num b{display:block;font-family:var(--display);font-weight:800;font-size:clamp(56px,9vw,96px);line-height:1;color:var(--gold)}
+.mm-num span{opacity:.8;font-weight:700}
+@media (max-width:640px){.mm{grid-template-columns:1fr}.mm-num{text-align:left}}
+/* about / features */
+.about{display:grid;grid-template-columns:1fr 1fr;padding:0;background:var(--mist)}
+.about-media{touch-action:pan-y;position:relative;min-height:560px;overflow:hidden;background:#1A2747}
+.about-media img{-webkit-user-drag:none;user-select:none;position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.2s ease}
+.about-media img.on{opacity:1}
+.about-dots{position:absolute;left:50%;bottom:16px;transform:translateX(-50%);display:flex;gap:8px;z-index:2}
+.about-dots button{width:9px;height:9px;border-radius:50%;border:0;padding:0;background:rgba(255,255,255,.55)}
+.about-dots button[aria-current="true"]{background:#fff;width:22px;border-radius:99px}
+.about-body{padding:48px clamp(20px,4vw,56px)}
+.about-title{font-family:var(--display);font-weight:800;text-transform:uppercase;letter-spacing:-.01em;font-size:clamp(26px,2.8vw,38px);margin:0 0 22px}
+.feat{list-style:none;padding:0;margin:0 0 24px;display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+@media (max-width:1100px) and (min-width:901px),(max-width:560px){.feat{grid-template-columns:repeat(3,1fr)}}
+.feat li{line-height:1.25;background:var(--card);border-radius:10px;box-shadow:0 2px 8px rgba(20,33,61,.08);padding:14px 6px 12px;display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center;font-size:14.5px;font-weight:600}
+.feat svg{width:40px;height:40px;color:var(--text)}
+.about-body p{font-size:17px;line-height:1.65;margin:0 0 16px}
+.about-stats{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:22px 0 24px}
+.about-stats div{background:#14213D;color:#fff;border-radius:12px;padding:16px 18px}
+.about-stats span{display:block;font-size:13px;opacity:.75;font-weight:600}
+.about-stats b{display:block;font-family:var(--display);font-weight:800;font-size:clamp(20px,2vw,26px);color:var(--gold);white-space:nowrap}
+@media (max-width:900px){.about{grid-template-columns:1fr}.about-media{min-height:0;aspect-ratio:4/3}}
+@media (max-width:480px){.about-stats{grid-template-columns:1fr}}
+/* ENTER PAGE (tabs + list) */
+[hidden]{display:none!important}
+.etop{background:var(--card);border-bottom:1px solid var(--line);padding-top:30px;text-align:center}
+.et-title{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:clamp(24px,4.4vw,40px);line-height:1.08;letter-spacing:-.01em;margin:0 0 16px}
+.et-sub{font-weight:700;font-size:clamp(16px,2.2vw,19px);margin:0 auto 20px;max-width:30ch}
+.etabs{display:grid;grid-template-columns:repeat(3,1fr);max-width:640px;margin:0 auto}
+.etabs button{background:none;border:0;border-bottom:3px solid transparent;padding:14px 6px 16px;color:var(--text);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px}
+.etabs b{font-size:15px}
+.etabs small{font-size:12.5px;color:var(--muted);line-height:1.25}
+.etabs button[aria-selected="true"]{border-bottom-color:#14213D}
+.etabs button[aria-selected="true"] b{color:#1B6E8C}
+.ebody{padding-top:26px;padding-bottom:50px}
+.ecause{max-width:560px;margin:0 auto 26px;text-align:center}
+.ecause .ph{width:120px;height:64px;margin:0 auto 12px;font-size:11px;padding:4px}
+.ecause p{font-size:clamp(16px,2.4vw,19px);line-height:1.5;margin:0}
+.blist{display:grid;gap:12px;max-width:560px;margin:0 auto}
+.brow{display:flex;align-items:center;justify-content:space-between;background:var(--card);border-radius:12px;padding:16px 18px 16px 22px;box-shadow:0 2px 10px rgba(20,33,61,.07)}
+.bprice{font-family:var(--display);font-weight:800;font-size:28px;line-height:1.05}
+.bent{font-weight:700;font-size:15px;margin-top:4px}
+.buy{background:var(--gold);color:#14213D;border:0;border-radius:999px;padding:12px 22px;font-weight:800;font-size:15.5px;white-space:nowrap}
+.buy.added{background:var(--ok);color:#fff}
+.buy.block{width:100%;padding:15px;font-size:17px;margin-top:auto}
+.subs-title{text-align:center;font-size:clamp(26px,4vw,34px);margin:0 0 22px}
+.srail{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(260px,290px);gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:14px 4px 18px;margin:0 -20px;padding-left:20px;padding-right:20px;scroll-padding-left:20px}
+@media (min-width:1180px){.srail{grid-auto-flow:row;grid-template-columns:repeat(4,1fr);overflow:visible;margin:0}}
+.scard{scroll-snap-align:start;position:relative;background:var(--card);border-radius:18px;box-shadow:0 4px 18px rgba(20,33,61,.12);display:flex;flex-direction:column;overflow:visible}
+.sbadge{position:absolute;top:-12px;left:50%;transform:translateX(-50%);background:#1B6E8C;color:#fff;font-weight:800;font-size:11.5px;text-transform:uppercase;letter-spacing:.03em;padding:7px 14px;border-radius:0 0 12px 12px;white-space:nowrap;z-index:1}
+.shead{background:#14213D;color:#fff;border-radius:18px 18px 0 0;padding:40px 18px 22px;text-align:center}
+.sent{color:var(--gold);font-weight:800;font-size:18px}
+.sprice{font-family:var(--display);font-weight:800;font-size:44px;line-height:1.05}
+.sprice span{font-family:var(--body);font-weight:500;font-size:20px;opacity:.9}
+.sbody{padding:18px;display:flex;flex-direction:column;gap:14px;flex:1}
+.schecks{list-style:none;padding:0;margin:0;display:grid;gap:10px;font-size:14.5px}
+.schecks li{display:grid;grid-template-columns:22px 1fr;gap:8px}
+.schecks li::before{content:"✓";font-weight:800;font-size:18px;line-height:1.1}
+.sbonus{display:grid;grid-template-columns:24px 1fr;gap:8px;background:#FDF0F0;border:1px solid #F4D3D3;border-radius:10px;padding:12px;font-size:14px;color:#14213D}
+.sbonus b:first-child{color:#1B6E8C}
+.elegal{max-width:640px;margin:26px auto 0;text-align:left}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .sbonus{background:#2A2230;border-color:#4A3346;color:var(--text)}}
+.charity-name{display:inline-block;margin-bottom:12px;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+.charity-name b{display:block;font-family:var(--display);font-size:22px;letter-spacing:-.01em;text-transform:none;color:var(--text)}
+/* CART PAGE */
+.limit{margin:12px 0 0;font-size:12.5px;color:var(--muted);font-weight:600}
+.limit .bar{height:6px;border-radius:99px;background:var(--mist);overflow:hidden;margin-bottom:6px}
+.limit .bar i{display:block;height:100%;background:var(--gold)}
+
+.cartpage{padding-top:28px;padding-bottom:60px}
+.eb-banner{background:#14213D;color:#fff;border-radius:16px;padding:16px 20px;display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:22px}
+.eb-banner .eb-thumb{width:64px;height:64px;border-radius:12px;object-fit:cover;flex:none}
+.eb-banner .ph{width:64px;height:64px;border-radius:12px;font-size:10px;padding:4px;flex:none}
+.eb-banner strong{display:block;font-family:var(--display);font-size:18px}
+.eb-banner .cd{margin-left:auto;display:flex;gap:6px}
+.eb-banner .cd div{background:rgba(255,255,255,.1);border-radius:10px;padding:6px 10px;text-align:center;min-width:52px}
+.eb-banner .cd b{display:block;font-family:var(--display);font-size:22px;color:var(--gold);line-height:1.1}
+.eb-banner .cd span{font-size:11px;opacity:.75}
+.cartgrid{display:grid;grid-template-columns:1.5fr 1fr;gap:28px;align-items:start}
+@media (max-width:900px){.cartgrid{grid-template-columns:1fr}}
+.cartpage h1{font-family:var(--display);font-weight:800;font-size:clamp(28px,4vw,40px);letter-spacing:-.02em;margin:0 0 16px}
+.line{background:var(--card);border:1.5px solid var(--line);border-radius:16px;margin-bottom:14px;overflow:hidden}
+.line .top-row{display:grid;grid-template-columns:auto 1fr auto;gap:16px;align-items:center;padding:18px}
+.line .tk{width:72px;height:72px;border-radius:14px;background:#14213D;color:var(--gold);display:grid;place-items:center;text-align:center;font-family:var(--display);font-weight:800;font-size:24px;line-height:1}
+.line .tk small{display:block;font-family:var(--body);font-size:10px;color:#fff;font-weight:700;margin-top:3px}
+.line .nm{font-weight:800;font-size:17px}
+.line .sm{font-size:13.5px;color:var(--muted)}
+.line .pr{text-align:right}
+.line .pr s{color:var(--muted);font-size:14px;display:block}
+.line .pr strong{font-family:var(--display);font-size:24px}
+.qty{display:inline-flex;align-items:center;gap:0;margin-top:8px;border:1.5px solid var(--line);border-radius:10px;overflow:hidden}
+.qty button{width:34px;height:32px;border:0;background:var(--mist);color:var(--text);font-weight:800;font-size:16px}
+.qty span{min-width:34px;text-align:center;font-weight:800}
+.rm{background:none;border:0;color:var(--muted);font-size:13px;text-decoration:underline;padding:0;margin-left:12px}
+.upsell{background:var(--gold-soft);color:#14213D;display:flex;align-items:center;gap:12px;padding:12px 18px;font-size:14px;font-weight:600;flex-wrap:wrap}
+.upsell b{font-weight:800}
+.upsell button{margin-left:auto;background:#14213D;color:#fff;border:0;border-radius:999px;padding:9px 16px;font-weight:800;font-size:13.5px}
+.cross{background:var(--card);border:1.5px dashed var(--gold);border-radius:16px;padding:20px;margin-top:22px}
+.cross h3{margin-bottom:4px}
+.cross-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}
+@media (max-width:560px){.cross-grid{grid-template-columns:1fr}}
+.cross-card{border:1.5px solid var(--line);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:6px}
+.cross-card .big{font-family:var(--display);font-weight:800;font-size:28px;line-height:1}
+.quickadd{margin-top:22px}
+.chips{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
+.chip{border:1.5px solid var(--line);background:var(--card);color:var(--text);border-radius:12px;padding:10px 14px;font-weight:700;font-size:14px;text-align:left}
+.chip span{display:block;font-size:12px;color:var(--muted);font-weight:600}
+.chip:hover{border-color:#14213D}
+.cartsum{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;position:sticky;top:calc(84px + env(safe-area-inset-top,0px))}
+.bigentries{background:#14213D;color:#fff;border-radius:14px;padding:18px;text-align:center;margin-bottom:16px}
+.bigentries b{display:block;font-family:var(--display);font-size:46px;line-height:1;color:var(--gold)}
+.bigentries span{font-size:14px;opacity:.85}
+.row{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;font-size:15px}
+.row.total{font-weight:800;font-size:20px;border-top:1px solid var(--line);padding-top:12px;margin-top:6px}
+.save{color:var(--ok);font-weight:800}
+.eligible{display:flex;gap:10px;align-items:center;background:var(--mist);border-radius:12px;padding:10px 12px;font-size:13.5px;font-weight:600;margin:14px 0}
+.trust{list-style:none;padding:0;margin:16px 0 0;display:grid;gap:8px;font-size:13.5px;color:var(--muted)}
+.trust li{display:flex;gap:8px}
+.entries-pill{background:var(--gold-soft);color:#14213D;border-radius:10px;padding:10px 12px;text-align:center;font-weight:700;font-size:14px;margin-bottom:12px}
+.empty{text-align:center;padding:60px 20px;background:var(--card);border:1.5px dashed var(--line);border-radius:18px}
+.mbar{display:none}
+@media (max-width:900px){
+  .mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:35;background:var(--card);border-top:1px solid var(--line);padding:12px 16px calc(12px + env(safe-area-inset-bottom,0px));align-items:center;gap:12px}
+  .mbar div{font-size:13px;color:var(--muted)}
+  .mbar strong{display:block;font-family:var(--display);font-size:20px;color:var(--text)}
+  .mbar .btn{margin-left:auto;padding:13px 22px}
+  .cartpage{padding-bottom:110px}
+}
+/* CHECKOUT (single column, card layout) */
+body.co-mode > header.top, body.co-mode > footer, body.co-mode .countbar{display:none!important}
+.cop{max-width:500px;margin:0 auto;padding:0 0 44px}
+.co-head{background:var(--card);border-bottom:1px solid var(--line);padding:10px 18px;position:sticky;top:0;z-index:60;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.co-head .co-logo{line-height:0;display:block}
+.co-head .co-logo img{height:52px;width:auto}
+.co-secure{display:flex;align-items:center;gap:6px;font-size:12.5px;font-weight:700;color:var(--muted)}
+.co-secure svg{width:16px;height:16px;color:var(--ok)}
+.co-main{padding:18px 16px 0}
+.co-back{display:inline-flex;align-items:center;gap:4px;font-size:13px;font-weight:700;color:var(--muted);text-decoration:none;margin-bottom:12px}
+.co-crumbs{display:flex;justify-content:center;align-items:center;gap:8px;font-size:13px;color:var(--muted);margin:2px 0 14px}
+.co-crumbs a{color:#1B6E8C;text-decoration:none}
+.co-crumbs b{color:var(--text);font-weight:600}
+.xp{margin-bottom:16px}
+.xp-title{text-align:center;font-size:13.5px;color:var(--muted);margin:0 0 10px}
+.xp-btns{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.xp-btn{height:46px;border:0;border-radius:8px;display:flex;align-items:center;justify-content:center;gap:4px;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;font-size:19px;font-weight:500;transition:filter .15s,transform .15s}
+.xp-btn:active{transform:scale(.97)}
+.xp-btn:hover{filter:brightness(1.08)}
+.xp-btn svg{height:20px;width:auto}
+.xp-apple{background:#000;color:#fff}
+.xp-apple svg{height:19px;margin-top:-3px}
+.xp-google{background:#000;color:#fff}
+.xp-google svg{height:18px}
+.xp-paypal{background:#FFC439;font-family:Verdana,Arial,sans-serif;font-style:italic;font-weight:800;font-size:19px;letter-spacing:-.02em}
+.xp-paypal b{color:#003087;font-weight:800}
+.xp-paypal i{color:#009CDE}
+.pay-err{margin:12px 0 0;color:#C0392B;font-weight:700;font-size:13.5px}
+#express-checkout-element:empty{display:none}
+.xp-or{display:flex;align-items:center;gap:10px;margin:16px 0 0;font-size:12.5px;color:var(--muted)}
+.xp-or::before,.xp-or::after{content:"";flex:1;height:1px;background:var(--line)}
+.co-card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:16px}
+.co-label{font-size:11.5px;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);font-weight:800;margin-bottom:14px}
+.os-item{display:flex;align-items:center;gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}
+.os-item:first-child{padding-top:0}
+.os-item:last-child{border-bottom:0;padding-bottom:0}
+.os-thumb{position:relative;width:64px;height:64px;border-radius:10px;flex-shrink:0;overflow:hidden;background:#14213D;border:1px solid var(--line)}
+.os-thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.os-thumb span{position:absolute;right:3px;bottom:3px;background:#14213D;color:var(--gold);font-family:var(--display);font-weight:800;font-size:11px;line-height:1;padding:3px 5px;border-radius:6px}
+.os-meta{flex:1;min-width:0}
+.os-meta b{display:block;font-size:14px;line-height:1.3}
+.os-meta .os-sub{font-size:12.5px;color:var(--muted);margin:2px 0 4px}
+.os-meta .pr{font-size:14px;font-weight:800}
+.qstep{display:flex;align-items:center;border:1px solid var(--line);border-radius:20px;flex-shrink:0}
+.qstep button{width:28px;height:28px;font-size:16px;font-weight:800;display:grid;place-items:center;color:var(--muted);background:none;border:0}
+.qstep span{width:20px;text-align:center;font-size:13px;font-weight:800}
+.os-x{background:none;border:0;color:var(--muted);font-size:12px;text-decoration:underline;flex-shrink:0}
+.os-totals{margin-top:16px;padding-top:14px;border-top:1px solid var(--line)}
+.os-totals .r{display:flex;justify-content:space-between;font-size:13.5px;color:var(--muted);margin-bottom:10px}
+.os-totals .r span:last-child{color:var(--text);font-weight:700}
+.os-totals .r.ent span:last-child{color:var(--ok);font-weight:800}
+.os-totals .r.tot{margin-top:4px;padding-top:12px;border-top:1px solid var(--line);margin-bottom:6px}
+.os-totals .r.tot span{font-weight:800;font-size:17px;color:var(--text)}
+.os-note{text-align:right;font-size:11px;color:var(--muted)}
+.os-eb{margin-top:12px;background:var(--gold-soft);color:#14213D;border-radius:10px;padding:9px 12px;font-size:12.5px;font-weight:700}
+.os-pay{display:flex;gap:6px;margin-top:14px;padding-top:14px;border-top:1px solid var(--line)}
+.pay-badge{display:flex;height:26px;width:40px;border:1px solid var(--line);border-radius:7px;background:#fff;overflow:hidden}
+.pay-badge svg{width:100%;height:100%}
+.os-sec{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--muted);margin-top:12px}
+.os-sec svg{width:14px;height:14px;color:var(--ok);flex-shrink:0}
+.os-sec b{color:#635BFF}
+.fld{margin-bottom:14px}
+.fld:last-child{margin-bottom:0}
+.fld label{display:block;font-size:13px;font-weight:700;margin-bottom:7px}
+.fld label .req{color:var(--muted);font-weight:500}
+.fld input,.fld select{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:10px;font:inherit;font-size:16px;color:var(--text);background:var(--card);appearance:none;-webkit-appearance:none}
+.fld select{background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%236b6b6b' stroke-width='2'><path d='M6 9l6 6 6-6'/></svg>");background-repeat:no-repeat;background-position:right 12px center;background-size:16px}
+.fld input::placeholder{color:#A9B0C0}
+.fld input:focus,.fld select:focus{outline:none;border-color:#14213D;box-shadow:0 0 0 3px var(--gold-soft)}
+.fld input.err{border-color:#C0392B}
+.fld-note{font-size:11.5px;color:var(--muted);margin-top:6px}
+.fld-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.chk{display:flex;gap:10px;align-items:flex-start;font-size:13.5px;margin-bottom:12px;line-height:1.45}
+.chk:last-child{margin-bottom:0}
+.chk input{margin-top:2px;width:18px;height:18px;flex-shrink:0;accent-color:#14213D}
+.chk input.err{outline:2px solid #C0392B;outline-offset:2px}
+.pay-mount{border:1px dashed var(--line);border-radius:10px;padding:16px;text-align:center;font-size:12.5px;color:var(--muted);background:var(--mist)}
+.express-div{display:flex;align-items:center;gap:10px;margin:14px 0;font-size:12.5px;color:var(--muted)}
+.express-div::before,.express-div::after{content:"";flex:1;height:1px;background:var(--line)}
+.pay-btn{width:100%;border:0;background:linear-gradient(180deg,#FFCB2E,#F2B705);color:#14213D;font-weight:800;font-size:16px;padding:17px;border-radius:999px;box-shadow:0 10px 22px -8px rgba(242,183,5,.6);display:flex;align-items:center;justify-content:center;gap:9px;transition:filter .18s,transform .18s}
+.pay-btn:hover{filter:brightness(1.04)}
+.pay-btn:active{transform:scale(.98)}
+.pay-btn:disabled{opacity:.5;cursor:not-allowed}
+.formerr{color:#C0392B;font-weight:700;font-size:13.5px;margin:0 0 12px;text-align:center;display:none}
+.co-foot{text-align:center;margin-top:18px}
+.co-foot .sl{display:flex;align-items:center;justify-content:center;gap:6px;font-size:12px;color:var(--muted);margin-bottom:10px;flex-wrap:wrap}
+.co-foot .sl svg{width:14px;height:14px;color:var(--ok)}
+.co-foot .sl b{color:#635BFF}
+.co-foot .links{font-size:11.5px;color:var(--muted)}
+.co-foot .links a{text-decoration:underline;margin:0 4px}
+.co-foot .free{font-size:11.5px;color:var(--muted);margin-top:8px}
+.co-foot .free a{text-decoration:underline}
+
+/* CONFIRM */
+.done{text-align:center;padding:70px 0}
+.done .tick{width:74px;height:74px;border-radius:50%;background:var(--ok);color:#fff;display:grid;place-items:center;font-size:36px;margin:0 auto 18px}
+.done .ref{display:inline-block;background:var(--card);border:1.5px dashed var(--line);border-radius:12px;padding:14px 22px;margin:18px 0;font-weight:700}
+
+.view{display:none}.view.on{display:block}
+.toast.on{visibility:visible}
+.toast{visibility:hidden;position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translate(-50%,120px);background:#14213D;color:#fff;padding:12px 18px;border-radius:12px;font-weight:700;font-size:14px;z-index:60;transition:transform .25s}
+.toast.on{transform:translate(-50%,0)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+<script src="https://js.stripe.com/v3/"></script>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#prize" data-go="prize" aria-label="Dreamworth — home"><img src="assets/logo.png" alt="Dreamworth — Life-changing prizes"></a>
+    <nav class="nav">
+      <a href="#prize" data-go="prize">The House</a>
+      <a href="#enter" data-go="enter">Enter</a>
+      <a href="#">Winners</a>
+      <a href="#prize-faq">How it works</a>
+    </nav>
+    <button class="basket" id="openCart" aria-label="Open basket">Basket <b id="cartCount">0</b></button>
+  </div>
+</header>
+<div class="countbar" id="countbar">Draw closes in <span id="cd">—</span> · Early Bird prize ends soon</div>
+
+<!-- ============ PRIZE PAGE ============ -->
+<main id="v-prize" class="view on">
+  <div class="hero" id="hero" data-mode="tour">
+    <div class="hero-bg">
+      <img id="heroImg" src="assets/photo-01.jpg" alt="The prize house at dusk, with its red-brick facade lit up and a circular driveway" fetchpriority="high">
+      <video id="heroVid" autoplay muted loop playsinline preload="auto" aria-hidden="true"><source src="assets/house-tour.mp4" type="video/mp4"></video>
+    </div>
+    <div class="hero-gal" id="stage" tabindex="0" aria-roledescription="carousel" aria-label="Photo gallery">
+      <img id="galImg" alt="Photo of the prize house">
+      <button class="arrow prev" id="galPrev" aria-label="Previous photo">‹</button>
+      <button class="arrow next" id="galNext" aria-label="Next photo">›</button>
+      <span class="counter" id="galCount">1 / 19</span>
+    </div>
+    <div class="hero-plans"><img src="assets/photo-02.jpg" alt="Floor plan of the house: ground floor, first floor and rooms above the garage. Total 857.3 sq m / 9,228 sq ft" loading="lazy" decoding="async"></div>
+    <div class="hero-inner">
+      <p class="kicker">Your chance to</p>
+      <h1>Win this £7 million house on East Road</h1>
+      <a class="btn btn-gold" href="#enter" data-go="enter">Enter now</a>
+    </div>
+    <nav class="hero-pills" aria-label="Explore the house">
+      <button class="on" data-jump="tour">Tour</button>
+      <button data-jump="gallery">Gallery</button>
+      <button data-jump="plans">Floor plans</button>
+      <a href="#rules" data-go="rules">Rules</a>
+      <a class="pill-enter" href="#enter" data-go="enter">Enter now</a>
+    </nav>
+  </div>
+
+  <section class="about" id="explore">
+    <div class="about-media" id="aboutMedia" aria-label="Photos of the house"></div>
+    <div class="about-body">
+      <h2 class="about-title">Live in. Rent out. Sell up.</h2>
+      <ul class="feat">
+        <li><svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 36V14"/><path d="M42 36V26"/><path d="M6 30h36"/><path d="M6 26h36v-2a4 4 0 0 0-4-4H22v6"/><rect x="10" y="19" width="9" height="7" rx="2"/></svg><span>6 bedrooms</span></li>
+        <li><svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 24h38"/><path d="M8 24v6a8 8 0 0 0 8 8h16a8 8 0 0 0 8-8v-6"/><path d="M14 38l-2 4M34 38l2 4"/><path d="M12 24V10a4 4 0 0 1 8 0"/><path d="M17 13h6"/></svg><span>6 bathrooms</span></li>
+        <li><svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 22v-6a4 4 0 0 1 4-4h20a4 4 0 0 1 4 4v6"/><path d="M6 34V26a4 4 0 0 1 8 0v4h20v-4a4 4 0 0 1 8 0v8z"/><path d="M10 34v4M38 34v4"/></svg><span>4 reception rooms</span></li>
+        <li><svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="7" width="34" height="34" rx="1"/><path d="M7 24h14M21 7v10M27 24h14M27 24v17M21 30v11"/></svg><span>9,228 sq ft</span></li>
+        <li><svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 32V10a4 4 0 0 1 8 0"/><path d="M30 32V10a4 4 0 0 1 8 0"/><path d="M16 17h14M16 24h14"/><path d="M5 36c3 0 3-2 6-2s3 2 6 2 3-2 6-2 3 2 6 2 3-2 6-2 3 2 6 2"/><path d="M5 42c3 0 3-2 6-2s3 2 6 2 3-2 6-2 3 2 6 2 3-2 6-2 3 2 6 2"/></svg><span>Swimming pool</span></li>
+      </ul>
+      <p>Wake up behind private gates on East Road, in a grand Georgian-style home set among mature pines. Step through the entrance hall, with its domed skylight, into a vast kitchen and family room that opens onto a columned loggia, the garden and the swimming pool. Four reception rooms, a bar, a study and six bedrooms — including a principal suite with its own dressing room and terrace — give you space for every kind of day.</p>
+      <p>There's one guaranteed winner. This £7 million house could be yours: <b>mortgage-free</b>, with stamp duty and conveyancing fees covered, <b>£350,000 of furnishings included</b> and <b>£300,000 in cash</b> paid when the house is transferred to you.</p>
+      <div class="about-stats">
+        <div><span>House value</span><b>£7,000,000</b></div>
+        <div><span>Estimated monthly rental</span><b>£9,000 – £11,000</b></div>
+      </div>
+      <a class="btn btn-gold" href="#enter" data-go="enter">Enter now</a>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="perks">
+        <div class="perk"><div class="ico">💷</div><h3>£300,000 cash</h3><p class="muted">Paid in full to the winner when the house is transferred to them.</p></div>
+        <div class="perk"><div class="ico">🛋️</div><h3>Fully furnished</h3><p class="muted">Every piece of furniture in the photos is included, worth £350,000.</p></div>
+        <div class="perk"><div class="ico">🔑</div><h3>No mortgage</h3><p class="muted">Stamp duty and conveyancing fees are covered for the winner.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="earlybird">
+        <figure class="eb-card">
+          <div class="eb-img" id="ebImg"><img id="porscheImg" src="assets/photo-03.jpg" alt="Blue Porsche 911 Carrera on a mountain road"></div>
+          <div class="eb-amount" aria-hidden="true">+£100,000</div>
+          <figcaption>£100k + a Porsche 911 Carrera | Early Bird Prize</figcaption>
+        </figure>
+        <div>
+          <span class="stamp">Early Bird prize</span>
+          <h2>Enter by 24 December to also win a Porsche 911 Carrera + £100,000</h2>
+          <p class="muted">Every entry made before the Early Bird deadline also goes into the draw for a Porsche 911 Carrera and £100,000 in cash, on top of your chance to win the house.</p>
+          <a class="btn btn-gold" href="#enter" data-go="enter">Enter now</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="mm">
+        <div><span class="stamp">Separate draw</span><h2>Monthly Millionaire</h2>
+        <p>Win <b>£1,000,000</b>, paid as <b>£83,333 every month for a year</b>. Entries included with every monthly subscription.</p>
+        <a href="#rules" data-go="rules" class="mm-link">See how it works ›</a></div>
+        <div class="mm-num"><b>£1M</b><span>12 × £83,333</span></div>
+      </div>
+    </div>
+  </section>
+
+
+  <section style="padding-top:0" id="prize-faq">
+    <div class="wrap">
+      <h2>How it works</h2>
+      <div class="perks">
+        <div class="perk"><h3>1. Choose your entries</h3><p class="muted">Pick a bundle, subscribe monthly, or enter free by post.</p></div>
+        <div class="perk"><h3>2. Checkout</h3><p class="muted">Pay securely. Your entries are confirmed by email straight away.</p></div>
+        <div class="perk"><h3>3. The draw</h3><p class="muted">Winners are drawn independently after the closing date on 26 December 2026.</p></div>
+      </div>
+      <p class="legal" style="margin-top:22px">UK residents aged 18+ only. No purchase necessary — free postal entry available. Draw closes 26 December 2026. Dreamworth [Ltd], company no. [number]. Terms apply.</p>
+    </div>
+  </section>
+</main>
+
+<!-- ============ ENTER PAGE ============ -->
+<main id="v-enter" class="view">
+  <div class="etop">
+    <div class="wrap">
+      <h1 class="et-title">Your chance to win this<br>£7 million house on East Road</h1>
+      <p class="et-sub">Choose below how you'd like to enter the draw</p>
+    </div>
+    <div class="etabs" role="tablist">
+      <button role="tab" aria-selected="false" data-etab="postal"><b>Postal</b><small>No purchase necessary</small></button>
+      <button role="tab" aria-selected="true" data-etab="single"><b>Single purchase</b></button>
+      <button role="tab" aria-selected="false" data-etab="subs"><b>Subscription</b></button>
+    </div>
+  </div>
+
+  <div class="wrap ebody">
+    <div class="ecause">
+      <div class="charity-name">Supporting<b>Cancer Research UK</b></div>
+      <p>Every entry you make into the East Road House Draw will help <b>Cancer Research UK</b>: 10% of every entry fee goes to funding research to help beat cancer.</p>
+    </div>
+
+    <div data-epanel="single" class="blist" id="bundles"></div>
+
+    <div data-epanel="subs" hidden>
+      <h2 class="subs-title">Monthly Subscriptions</h2>
+      <div class="srail" id="subs"></div>
+    </div>
+
+    <div data-epanel="postal" class="postal" hidden>
+      <h3>Enter for free by post</h3>
+      <p class="muted">Postal entries have exactly the same chance of winning as paid entries. One entry per postcard or envelope; no limit on how many you send.</p>
+      <ol>
+        <li>On a postcard or sheet of paper, write your full name, address, postcode, email and phone number (optional).</li>
+        <li>Write the name of the draw you're entering: "East Road House Draw" (or "Monthly Millionaire").</li>
+        <li>Post it first or second class to the address below, to arrive by 5pm on 31 December 2026 (29 December 2026 for the Early Bird prize).</li>
+      </ol>
+      <div class="address">East Road House Draw — Postal Entries<br>East Road<br>St George's Hill, Weybridge<br>KT13 0LD</div>
+      <p class="legal" style="margin-top:14px">Full postal entry rules are in the <a href="#rules" data-go="rules">Official Rules</a>.</p>
+    </div>
+
+    <p class="legal elegal">Dreamworth will donate 10% of all entry fees received from the East Road House Draw to Cancer Research UK (registered charity no. 1089464 in England and Wales and SC041666 in Scotland). Dreamworth is the promoter of the East Road House Draw, which closes on 26 December 2026. For full details of all closing dates, see the <a href="#rules" data-go="rules">Official Rules</a>. UK residents aged 18+ only. No purchase necessary. £300,000 cash prize paid on transfer of the house. Terms apply.</p>
+  </div>
+</main>
+
+<!-- ============ RULES ============ -->
+<main id="v-rules" class="view">
+  <div class="rules-head"><div class="wrap">
+    <button class="back" data-back>‹ Back</button>
+    <p class="eyebrow">The legal bit — please read</p>
+    <h1>East Road House Draw — Official Rules</h1>
+    <p class="muted-l">These rules apply to every prize in the East Road House Draw. By entering, you agree to them.</p>
+  </div></div>
+  <div class="wrap rules">
+    <nav class="toc" aria-label="On this page">
+      <a href="#r-basics">The basics</a><a href="#r-grand">The Grand Prize</a><a href="#r-early">Early Bird</a><a href="#r-mm">Monthly Millionaire</a><a href="#r-entry">Entry requirements</a><a href="#r-win">If you win</a><a href="#r-final">Final terms</a>
+    </nav>
+    <div class="rules-body">
+
+    <h2 id="r-basics">The basics</h2>
+    <details open><summary>Who runs this draw</summary>
+      <p>The East Road House Draw (the <b>Draw</b>) is run and promoted by <b>Dreamworth [Ltd]</b>, a company registered in England and Wales under number <b>[company number]</b>, with its registered office at <b>[registered address]</b> (<b>we</b>, <b>us</b>, the <b>Promoter</b>).</p>
+      <p>These Official Rules set out how the Draw works, who can enter and how prizes are awarded. Words in <b>bold</b> have the meaning given where they first appear.</p></details>
+    <details><summary>No purchase necessary</summary>
+      <p>You never have to pay to enter. A free postal entry route is available for every prize in the Draw, with the same deadlines (extended for post) and exactly the same chance of winning as a paid entry.</p>
+      <p>Winners are selected at random from all eligible entries, using an independently verified process that treats paid and postal entries identically. Your chance of winning depends on the total number of eligible entries received.</p></details>
+    <details><summary>Where your entry fee goes</summary>
+      <p>The Promoter will donate <b>10% of all entry fees received</b> from the Draw to Cancer Research UK, a registered charity in England and Wales (1089464), Scotland (SC041666), the Isle of Man (1103) and Jersey (247). Postal entries are free and are not included in this calculation. The donation will be paid within 30 days of the Draw closing.</p></details>
+
+    <h2 id="r-grand">The Grand Prize</h2>
+    <div class="rtable">
+      <div><b>The prize</b><span>The house on East Road shown on the Draw webpage (the <b>Property</b>), with an approximate retail value of <b>£7,000,000</b> at the start of the entry period, together with its furnishings (approximate value <b>£350,000</b>) and <b>£300,000</b> in cash, paid in full to the winner when the Property is transferred to them.</span></div>
+      <div><b>Number of winners</b><span>One.</span></div>
+      <div><b>How to enter — online</b><span>Buy any paid entry bundle or subscription on this website.</span></div>
+      <div><b>How to enter — by post</b><span>On a postcard or letter, write your full name, home address (no PO boxes), postcode, email address and phone number (optional), and post it to: <b>East Road House Draw — Postal Entries, East Road, St George's Hill, Weybridge, KT13 0LD</b>. One entry per envelope or postcard; no limit on how many you send.</span></div>
+      <div><b>Entry period</b><span>Online: [start date] – 26 December 2026 (23:59:59 UK time). Post: [start date] – 31 December 2026 (17:00 UK time).</span></div>
+      <div><b>Draw date</b><span>[date]</span></div>
+      <div><b>Winner notified</b><span>[date], by email and phone.</span></div>
+      <div><b>Accepting the prize</b><span>Reply to our notification within [96] hours.</span></div>
+      <div><b>Transfer of the Property</b><span>We pay stamp duty land tax and reasonable, pre-approved conveyancing costs to transfer the Property to the winner. The winner agrees to cooperate so the transfer can complete within [90] days of accepting. The Property may be subject to rights, covenants and restrictions on its title, and its market value may change over time.</span></div>
+      <div><b>Substitution</b><span>The prize can't be transferred or exchanged for cash by the winner. We may substitute all or part of it with a prize of equal or greater value [, including a cash alternative equal to the stated values].</span></div>
+    </div>
+
+    <h2 id="r-early">Early Bird prize</h2>
+    <div class="rtable">
+      <div><b>The prize</b><span>A Porsche 911 Carrera (approximate retail value <b>£[value]</b>) plus <b>£100,000</b> in cash.</span></div>
+      <div><b>Number of winners</b><span>One.</span></div>
+      <div><b>How to enter</b><span>Automatic. Every eligible entry to the Grand Prize made within the Early Bird entry period is also entered into this draw, with the same number of entries.</span></div>
+      <div><b>Entry period</b><span>Online: [start date] – 24 December 2026 (23:59:59 UK time). Post: [start date] – 29 December 2026 (17:00 UK time).</span></div>
+      <div><b>Draw date / notification</b><span>[date] / [date], by email.</span></div>
+      <div><b>Accepting the prize</b><span>Reply to our notification within [96] hours.</span></div>
+    </div>
+
+    <h2 id="r-mm">Monthly Millionaire</h2>
+    <div class="rtable">
+      <div><b>The prize</b><span><b>£1,000,000</b>, paid in 12 monthly instalments: 11 payments of £83,333.33 and a final payment of £83,333.37.</span></div>
+      <div><b>Separate draw</b><span>The Monthly Millionaire is a separate prize draw from the East Road House Draw, with its own entries, entry period and draw date.</span></div>
+      <div><b>Number of winners</b><span>One per draw.</span></div>
+      <div><b>How to enter — online</b><span>Included with every active monthly subscription: each subscriber receives the same number of entries into each Monthly Millionaire draw as their plan gives them in the house draw (e.g. 65 entries on the £10/month plan).</span></div>
+      <div><b>How to enter — by post</b><span>As for the house draw, marking the postcard or letter "Monthly Millionaire", to: East Road House Draw — Postal Entries, East Road, St George's Hill, Weybridge, KT13 0LD.</span></div>
+      <div><b>Entry period</b><span>Online: [start date] – [end date]. Post: [start date] – [end date + 2 days].</span></div>
+      <div><b>Draw date / notification</b><span>[date] / [date], by email and phone.</span></div>
+      <div><b>Instalments</b><span>The first instalment is paid within [30] days of the winner being verified, then one each month. Instalments are paid only to the verified winner's UK bank account and can't be transferred.</span></div>
+      <div><b>Accepting the prize</b><span>Reply to our notification within [96] hours.</span></div>
+    </div>
+
+    <h2 id="r-entry">Entry requirements</h2>
+    <details open><summary>Who can enter</summary>
+      <p>You must be <b>18 or over</b> and a legal resident of the United Kingdom, both when you enter and when you accept a prize. Employees of the Promoter, its partners and the independent scrutineer, and members of their households, can't enter.</p></details>
+    <details><summary>Deadlines</summary>
+      <p>Online entries must be received by <b>23:59:59</b> and postal entries by <b>17:00:00</b> (UK time) on the last day of the relevant entry period. Hand-delivered entries are not accepted. Our systems are the official timekeeper.</p></details>
+    <details><summary>Entry limits</summary>
+      <p>There's no limit on the number of entries. Paid online purchases are limited to <b>£500</b> per person per calendar month, across all draws. Postal entries are not limited.</p></details>
+    <details><summary>Invalid entries</summary>
+      <p>Incomplete, illegible, automated or bulk-submitted entries, and entries made in breach of these rules, are void.</p></details>
+
+    <h2 id="r-win">If you win</h2>
+    <details open><summary>Verification</summary>
+      <p>Before announcing a winner we verify their identity, age, address and eligibility. A potential winner who can't be verified or doesn't meet these rules will be disqualified and a new winner drawn from the remaining eligible entries.</p></details>
+    <details><summary>Accepting on time</summary>
+      <p>If a winner doesn't respond within the time stated for that prize, the prize is forfeited and we may draw an alternative winner. We aren't responsible for notification emails that fail to arrive for technical reasons outside our control.</p></details>
+    <details><summary>Winning more than one prize</summary>
+      <p>You can win more than one prize in the Draw.</p></details>
+    <details><summary>Your responsibilities</summary>
+      <p>Winners must complete and return any documents we reasonably request in order to receive a prize. Except where these rules say otherwise, winners are responsible for any taxes, costs and fees arising from owning or using a prize. Prizes are provided as-is, without warranties unless stated.</p></details>
+    <details><summary>Announcing winners</summary>
+      <p>We'll publish the winner's first name and county on our website after the prize is accepted. Any further publicity is optional and agreed with the winner.</p></details>
+
+    <h2 id="r-final">Final terms</h2>
+    <details><summary>Changes to the Draw</summary>
+      <p>We may extend, amend, suspend or cancel the Draw, or update these rules, only where circumstances beyond our reasonable control make it necessary. Any change will be published on this page.</p></details>
+    <details><summary>Severability</summary>
+      <p>Each clause operates separately. If any clause is found unlawful or unenforceable, the rest remain in full effect.</p></details>
+    <details><summary>Liability and governing law</summary>
+      <p>Nothing in these rules limits liability that can't be limited by law. These rules are governed by the law of England and Wales, and the courts of England and Wales have exclusive jurisdiction.</p></details>
+    <details><summary>Contact</summary>
+      <p>Questions about the Draw: <b>[support email]</b>.</p></details>
+
+    <p class="legal" style="margin-top:28px">Last updated: [date]</p>
+    <a class="btn btn-gold" href="#enter" data-go="enter" style="margin-top:10px">Enter now</a>
+    </div>
+  </div>
+</main>
+
+<!-- ============ CART PAGE ============ -->
+<main id="v-cart" class="view">
+  <div class="wrap cartpage">
+    <div class="steps"><span class="on">Basket</span><span>›</span><span>Details & payment</span><span>›</span><span>Confirmation</span></div>
+    <div class="eb-banner">
+      <img class="eb-thumb" id="porscheThumb" alt="Porsche 911 Carrera">
+      <div><strong>Your entries also count for the Early Bird prize</strong><span style="opacity:.8;font-size:14px">Check out by 24 December to also be in the draw for a Porsche 911 Carrera + £100,000.</span></div>
+      <div class="cd" aria-label="Early Bird countdown"><div><b id="ebD">0</b><span>days</span></div><div><b id="ebH">0</b><span>hrs</span></div><div><b id="ebM">0</b><span>mins</span></div></div>
+    </div>
+    <div id="cartContent"></div>
+  </div>
+  <div class="mbar" id="mbar"><div>Total · <span id="mEnt">0</span> entries<strong id="mTot">£0.00</strong></div><button class="btn btn-gold" data-checkout>Checkout</button></div>
+</main>
+
+<!-- ============ CHECKOUT ============ -->
+<main id="v-checkout" class="view">
+ <div class="cop">
+  <div class="co-head">
+    <a class="co-logo" href="#prize" data-go="prize" aria-label="Dreamworth — home"><img src="assets/logo.png" alt="Dreamworth"></a>
+    <div class="co-secure"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 4 5v6c0 5 3.4 9 8 11 4.6-2 8-6 8-11V5l-8-3Z"/><path d="M8.5 12.3l2.3 2.3 4.7-5.1"/></svg>Secure checkout</div>
+  </div>
+
+  <form class="co-main" id="coForm" novalidate>
+    <nav class="co-crumbs" aria-label="Checkout steps"><a href="#cart" data-go="cart">Your basket</a><span>›</span><b>Details</b><span>›</span><span>Payment</span></nav>
+    <div class="xp">
+      <p class="xp-title">Express checkout</p>
+      <div class="xp-btns">
+        <button type="button" class="xp-btn xp-apple" data-express="Apple Pay" aria-label="Pay with Apple Pay"><svg viewBox="0 0 17 20" aria-hidden="true"><path fill="currentColor" d="M14.1 10.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.8 1.2 1.8 2.6 3.2 2.5 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9-.1 0-2.7-1-2.7-4zM11.6 3c.7-.9 1.2-2 1.1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.1.1 2.3-.6 3-1.5z"/></svg>Pay</button>
+        <button type="button" class="xp-btn xp-google" data-express="Google Pay" aria-label="Pay with Google Pay"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M23.5 12.3c0-.8-.1-1.6-.2-2.3H12v4.4h6.5c-.3 1.5-1.1 2.7-2.4 3.6v3h3.9c2.2-2.1 3.5-5.1 3.5-8.7z"/><path fill="#34A853" d="M12 24c3.2 0 6-1.1 7.9-2.9l-3.9-3c-1.1.7-2.4 1.2-4 1.2-3.1 0-5.7-2.1-6.7-4.9H1.3v3.1C3.3 21.4 7.3 24 12 24z"/><path fill="#FBBC05" d="M5.3 14.4c-.2-.7-.4-1.5-.4-2.4s.1-1.6.4-2.4V6.5H1.3C.5 8.2 0 10 0 12s.5 3.8 1.3 5.5l4-3.1z"/><path fill="#EA4335" d="M12 4.8c1.8 0 3.3.6 4.6 1.8l3.4-3.4C17.9 1.2 15.2 0 12 0 7.3 0 3.3 2.6 1.3 6.5l4 3.1C6.3 6.9 8.9 4.8 12 4.8z"/></svg>Pay</button>
+        <button type="button" class="xp-btn xp-paypal" data-express="PayPal" aria-label="Pay with PayPal"><b>Pay</b><i>Pal</i></button>
+      </div>
+      <div id="express-checkout-element"></div>
+      <div class="xp-or">or pay by card</div>
+    </div>
+
+    <div class="co-card">
+      <div class="co-label">Order summary</div>
+      <div id="osItems"></div>
+      <div class="os-totals">
+        <div class="r"><span>Subtotal</span><span id="osSubtotal">£0.00</span></div>
+        <div class="r ent"><span>Entries into the £7M house draw</span><span id="osEntries">0</span></div>
+        <div class="r tot"><span>Total</span><span id="osTotal">£0.00</span></div>
+      </div>
+      <div class="os-note">All charges in British Pound (GBP)</div>
+      <div class="os-eb">⭐ Includes the Porsche 911 Carrera + £100,000 Early Bird draw</div>
+      <div class="os-pay" aria-label="Accepted cards">
+        <span class="pay-badge"><svg viewBox="0 0 52 34"><rect width="52" height="34" fill="#fff"/><text x="26" y="21" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-style="italic" font-size="13" fill="#1A1F71">VISA</text></svg></span>
+        <span class="pay-badge"><svg viewBox="0 0 52 34"><rect width="52" height="34" fill="#fff"/><circle cx="22" cy="17" r="9" fill="#EB001B"/><circle cx="32" cy="17" r="9" fill="#F79E1B"/><path d="M27 10a9 9 0 0 1 0 14 9 9 0 0 1 0-14z" fill="#FF5F00"/></svg></span>
+        <span class="pay-badge"><svg viewBox="0 0 52 34"><rect width="52" height="34" fill="#fff"/><circle cx="22" cy="17" r="9" fill="#0099DF"/><circle cx="32" cy="17" r="9" fill="#ED0006"/><path d="M27 10a9 9 0 0 1 0 14 9 9 0 0 1 0-14z" fill="#6C2A8C"/></svg></span>
+      </div>
+      <div class="os-sec"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"/></svg>Secure checkout powered by <b>Stripe</b></div>
+    </div>
+
+    <div class="co-card">
+      <div class="co-label">Your details</div>
+      <div class="fld"><label for="c-name">Full name <span class="req">*</span></label><input id="c-name" name="fullname" autocomplete="name" placeholder="Jamie Taylor" required></div>
+      <div class="fld"><label for="c-email">Email <span class="req">*</span></label><input id="c-email" type="email" name="email" autocomplete="email" placeholder="you@example.com" required><p class="fld-note">Your entry numbers and receipt are sent here.</p></div>
+      <div class="fld"><label for="c-phone">Mobile number <span class="req">*</span></label><input id="c-phone" type="tel" name="phone" autocomplete="tel" placeholder="+44 7911 123456" required><p class="fld-note">We'll call this number if you win.</p></div>
+      <div class="fld"><label for="c-dob">Date of birth <span class="req">*</span></label><input id="c-dob" type="date" name="dob" autocomplete="bday" required><p class="fld-note">You must be 18 or over to enter.</p></div>
+    </div>
+
+    <div class="co-card">
+      <div class="co-label">Address</div>
+      <div class="fld"><label for="c-country">Country / Region <span class="req">*</span></label><select id="c-country" name="country"><option>United Kingdom</option></select></div>
+      <div class="fld"><label for="c-post">Postcode <span class="req">*</span></label><input id="c-post" name="postcode" autocomplete="postal-code" placeholder="SW1A 1AA" required></div>
+      <div class="fld"><label for="c-a1">Address <span class="req">*</span></label><input id="c-a1" name="addr1" autocomplete="address-line1" placeholder="10 Downing Street" required></div>
+      <div class="fld"><label for="c-a2">Flat, floor, etc. (optional)</label><input id="c-a2" name="addr2" autocomplete="address-line2" placeholder="Flat 4B"></div>
+      <div class="fld-row">
+        <div class="fld"><label for="c-city">Town / City <span class="req">*</span></label><input id="c-city" name="city" autocomplete="address-level2" placeholder="London" required></div>
+        <div class="fld"><label for="c-county">County</label><input id="c-county" name="county" autocomplete="address-level1"></div>
+      </div>
+    </div>
+
+    <div class="co-card">
+      <div class="co-label">Payment details</div>
+      <div id="payment-element" class="pay-mount">🔒 The secure Stripe card form loads here once payments are connected.</div>
+      <p class="fld-note" id="subNote" hidden></p>
+      <p class="pay-err" id="payErr" role="alert" hidden></p>
+    </div>
+
+    <div class="co-card">
+      <div class="co-label">Confirm</div>
+      <label class="chk"><input type="checkbox" name="age" required><span>I confirm I'm 18 or over and a UK resident.</span></label>
+      <label class="chk"><input type="checkbox" name="terms" required><span>I agree to the <a href="#rules" data-go="rules">Official Rules</a>, <a href="#">Terms of Use</a> and <a href="#">Privacy Notice</a>.</span></label>
+      <label class="chk"><input type="checkbox" name="news"><span>Send me news about future draws (optional).</span></label>
+    </div>
+
+    <p class="formerr" id="formErr">Fill in the highlighted fields and tick both confirmations to continue.</p>
+    <button class="pay-btn" id="payBtn" type="submit">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="11" width="18" height="10" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+      <span id="payBtnLabel">Complete entry £0.00</span>
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+    </button>
+
+    <div class="co-foot">
+      <div class="sl"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 4 5v6c0 5 3.4 9 8 11 4.6-2 8-6 8-11V5l-8-3Z"/><path d="M8.5 12.3l2.3 2.3 4.7-5.1"/></svg>256-bit SSL encryption · Secure checkout powered by <b>Stripe</b></div>
+      <div class="links"><a href="#rules" data-go="rules">Official Rules</a>·<a href="#">Terms of Use</a>·<a href="#">Privacy Notice</a></div>
+      <p class="free">No purchase necessary. <a href="#enter" data-go="enter" data-postal>Free postal entry</a> available.</p>
+    </div>
+  </form>
+ </div>
+</main>
+
+<!-- ============ CONFIRMATION ============ -->
+<main id="v-done" class="view">
+  <div class="wrap done">
+    <div class="tick">✓</div>
+    <h2>You're in the draw</h2>
+    <p class="muted" id="doneMsg">Your entries are confirmed.</p>
+    <div class="ref" id="doneRef">Order #—</div>
+    <p class="muted">A confirmation email with your entry numbers is on its way.</p>
+    <a class="btn btn-ink" href="#prize" data-go="prize">Back to the house</a>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div><h4>Draw</h4><a href="#prize" data-go="prize">The House</a><a href="#enter" data-go="enter">Enter</a><a href="#">Past draws</a><a href="#">Winners</a></div>
+      <div><h4>Company</h4><a href="#">About us</a><a href="#">FAQs</a><a href="#">Contact</a></div>
+      <div><h4>Cause</h4><a href="https://www.cancerresearchuk.org" target="_blank" rel="noopener">Cancer Research UK</a></div>
+      <div><h4>Legal</h4><a href="#rules" data-go="rules">Official Rules</a><a href="#">Terms of Use</a><a href="#">Privacy Notice</a><a href="#">Cookie Notice</a><a href="#" data-go="enter" data-postal>Free postal entry</a></div>
+    </div>
+    <p class="note">The Dreamworth East Road House Draw is a prize draw, not a lottery. A free method of entry by post is available and has the same chance of winning as paid entries. UK residents aged 18+ only. This draw is not sponsored, endorsed or affiliated with Porsche AG or any of its affiliates. © 2026 Dreamworth.</p>
+  </div>
+</footer>
+
+<div class="toast" id="toast"></div>
+
+<script>
+const BUNDLES=[
+  {id:"b150",price:150,off:0,entries:320},
+  {id:"b50",price:50,off:0,entries:85},
+  {id:"b25",price:25,off:0,entries:40},
+  {id:"b15",price:15,off:0,entries:20},
+  {id:"b10",price:10,off:0,entries:15}
+];
+const SUBS=[
+  {id:"s10",price:10,off:0,entries:65},
+  {id:"s15",price:15,off:0,entries:100},
+  {id:"s25",price:25,off:0,entries:200},
+  {id:"s50",price:50,off:0,entries:640}
+];
+const ALL={};BUNDLES.forEach(b=>ALL[b.id]={...b,type:"one"});SUBS.forEach(s=>ALL[s.id]={...s,type:"sub"});
+const gbp=n=>"£"+n.toFixed(2);
+let cart={};
+try{cart=JSON.parse(localStorage.getItem("cart")||"{}")||{}}catch(e){cart={}}
+const save=()=>{try{localStorage.setItem("cart",JSON.stringify(cart))}catch(e){}};
+
+function renderBundles(){
+  document.getElementById("bundles").innerHTML=[...BUNDLES].reverse().map(b=>`
+    <div class="brow"><div><div class="bprice">£${b.price}</div><div class="bent">${b.entries} Entries</div></div>
+      <button class="buy" data-add="${b.id}">Buy now</button></div>`).join("");
+  document.getElementById("subs").innerHTML=SUBS.map(x=>`
+    <article class="scard">
+      <div class="sbadge">Bonus draw included</div>
+      <div class="shead"><div class="sent">${x.entries} Entries</div><div class="sprice">£${x.price}<span>/month</span></div></div>
+      <div class="sbody">
+        <ul class="schecks"><li><span>Cancel at any time</span></li><li><span><b>${x.entries} entries</b> into every Early Bird and Grand Prize draw</span></li></ul>
+        <div class="sbonus"><span class="ico">💰</span><div><b>BONUS DRAW:</b> Get <b>${x.entries}</b> entries into the Monthly Millionaire draw for a chance to win £1,000,000</div></div>
+        <button class="buy block" data-add="${x.id}">Enter now</button>
+      </div>
+    </article>`).join("");
+}
+function totals(){
+  let sub=0,disc=0,ent=0,count=0;
+  for(const id in cart){const p=ALL[id],q=cart[id];sub+=p.price*q;disc+=p.off*q;ent+=p.entries*q;count+=q}
+  return{sub,disc,total:sub-disc,ent,count};
+}
+const nextUp=id=>{const i=BUNDLES.findIndex(b=>b.id===id);return i>0?BUNDLES[i-1]:null};
+const LIMIT=500;
+function wouldExceed(mut){const bak=JSON.stringify(cart);mut();const over=totals().total>LIMIT;cart=JSON.parse(bak);return over}
+function limitMsg(){toast("Limit reached: £500 per person per month")}
+function renderCart(){
+  const t=totals(),box=document.getElementById("cartContent");
+  document.getElementById("cartCount").textContent=t.count;
+  const hasSub=Object.keys(cart).some(id=>ALL[id].type==="sub");
+  if(!t.count){
+    box.innerHTML=`<div class="empty"><h2>Your basket is empty</h2><p class="muted">Choose your entries to be in the draw for the house.</p><button class="btn btn-gold" data-go="enter">Choose entries</button></div>`;
+    document.getElementById("mbar").style.visibility="hidden";
+  }else{
+    document.getElementById("mbar").style.visibility="";
+    const lines=Object.keys(cart).map(id=>{const p=ALL[id],q=cart[id],up=p.type==="one"?nextUp(id):null;
+      const extra=up?(up.price-up.off)-(p.price-p.off):0;
+      return `<div class="line"><div class="top-row">
+        <div class="tk">${p.entries}<small>ENTRIES</small></div>
+        <div><div class="nm">${p.type==="sub"?"Monthly subscription":"House draw bundle"}</div>
+          <div class="sm">${p.type==="sub"?`${p.entries} entries into every draw + Monthly Millionaire bonus draw · £${p.price}/month · cancel any time`:`${p.entries} entries into the house draw${q>1?` × ${q}`:""} · includes Early Bird prize`}</div>
+          ${p.type==="one"?`<div class="qty"><button data-q="${id}" data-d="-1" aria-label="Remove one">−</button><span>${q}</span><button data-q="${id}" data-d="1" aria-label="Add one">+</button></div>`:""}<button class="rm" data-rm="${id}">Remove</button></div>
+        <div class="pr">${p.off?`<s>${gbp(p.price*q)}</s>`:""}<strong>${gbp((p.price-p.off)*q)}</strong></div>
+      </div>
+      ${up&&t.total+extra<=LIMIT?`<div class="upsell">⬆️ <span>Upgrade to <b>${up.entries} entries</b> for just <b>£${extra}</b> more — that's <b>${up.entries-p.entries} extra entries</b>.</span><button data-up="${id}">Upgrade</button></div>`:""}
+      </div>`}).join("");
+    const cross=true?"":`<div class="cross"><h3>Get the best value with a subscription</h3><p class="muted" style="margin:0">Entries into every draw each month, plus entries into the Monthly Millionaire £1,000,000 draw. Cancel any time.</p>
+      <div class="cross-grid">${SUBS.filter(x=>x.id==="s15"||x.id==="s25").map(x=>`<div class="cross-card"><div class="big">${x.entries}</div><div class="sm muted">entries every month</div><div><b>£${x.price}</b>/month</div><button class="add" data-add="${x.id}" style="margin-top:6px">Add subscription</button></div>`).join("")}</div></div>`;
+    const quick=hasSub?"":`<div class="quickadd"><h3>Add another bundle</h3><div class="chips">${BUNDLES.map(b=>`<button class="chip" data-add="${b.id}">+ ${b.entries} entries<span>£${b.price-b.off}</span></button>`).join("")}</div></div>`;
+    box.innerHTML=`<div class="cartgrid"><div><h1>Your basket</h1>${lines}${cross}${quick}</div>
+      <aside class="cartsum">
+        <div class="bigentries"><b>${t.ent.toLocaleString()}</b><span>entries into the £7 million house draw</span></div>
+        <div class="row"><span>Subtotal</span><span>${gbp(t.sub)}</span></div>
+        ${t.disc?`<div class="row"><span>Offer discount</span><span class="save">−${gbp(t.disc)}</span></div>`:""}
+        <div class="row total"><span>Total</span><span>${gbp(t.total)}</span></div>
+        <div class="limit"><div class="bar"><i style="width:${Math.min(100,t.total/LIMIT*100)}%"></i></div><span>${gbp(t.total)} of your £500 monthly limit</span></div>
+        <div class="eligible">⭐ Eligible for the Porsche 911 Carrera + £100,000 Early Bird — check out by 24 December</div>
+        <button class="btn btn-gold btn-block" data-checkout>Proceed to checkout</button>
+        <button class="btn btn-block" style="background:transparent;color:var(--text);padding:10px" data-go="enter">Continue choosing entries</button>
+        <ul class="trust"><li>🔒 Secure payment</li><li>✉️ Entries confirmed by email straight away</li><li>🇬🇧 UK residents aged 18+ only</li><li>📮 No purchase necessary — <a href="#" data-go="enter" data-postal>free postal entry</a></li></ul>
+      </aside></div>`;
+  }
+  document.getElementById("mEnt").textContent=t.ent.toLocaleString();
+  document.getElementById("mTot").textContent=gbp(t.total);
+  document.getElementById("osItems").innerHTML=Object.keys(cart).map(id=>{const p=ALL[id],q=cart[id];
+    return `<div class="os-item"><div class="os-thumb"><img src="assets/photo-01.jpg" alt="" loading="lazy"><span>${p.entries}</span></div>
+      <div class="os-meta"><b>${p.type==="sub"?"Monthly subscription":"House draw bundle"}</b>
+        <div class="os-sub">${p.type==="sub"?`${p.entries} entries every month · cancel any time`:`${p.entries} entries`}</div>
+        <div class="pr">${gbp(p.price*q)}${p.type==="sub"?"<span style='font-weight:600;color:var(--muted)'> /month</span>":""}</div></div>
+      ${p.type==="one"?`<div class="qstep"><button type="button" data-q="${id}" data-d="-1" aria-label="Remove one">−</button><span>${q}</span><button type="button" data-q="${id}" data-d="1" aria-label="Add one">+</button></div>`:`<button type="button" class="os-x" data-rm="${id}">Remove</button>`}
+    </div>`}).join("")||`<p class="muted" style="text-align:center;font-size:13px">Your basket is empty. <a href="#enter" data-go="enter" style="font-weight:700;text-decoration:underline">Choose entries</a></p>`;
+  document.getElementById("osSubtotal").textContent=gbp(t.sub);
+  document.getElementById("osTotal").textContent=gbp(t.total);
+  document.getElementById("osEntries").textContent=t.ent.toLocaleString();
+  document.getElementById("payBtnLabel").textContent=`Complete entry ${gbp(t.total)}`;
+  document.getElementById("payBtn").disabled=!t.count;
+  document.querySelectorAll("#bundles [data-add], #subs [data-add]").forEach(b=>{
+    const q=cart[b.dataset.add];b.classList.toggle("added",!!q);
+    b.textContent=q?(ALL[b.dataset.add].type==="sub"?"Added ✓":`In basket (${q}) ✓`):(ALL[b.dataset.add].type==="sub"?"Enter now":"Buy now");
+  });
+  if(document.getElementById("v-checkout").classList.contains("on")&&typeof setupPayments==="function")setupPayments();
+  save();
+}
+function openCart(){go("cart")}
+function toast(m){const t=document.getElementById("toast");t.textContent=m;t.classList.add("on");clearTimeout(t._t);t._t=setTimeout(()=>t.classList.remove("on"),1800)}
+
+let prevView="prize";
+function go(v){
+  const cur=document.querySelector(".view.on");if(cur&&v==="rules"&&cur.id!=="v-rules")prevView=cur.id.slice(2);
+  const hv=document.getElementById("heroVid");if(v==="prize"&&window.heroMode)window.heroMode("tour");else if(hv)hv.pause();
+  document.querySelectorAll(".view").forEach(x=>x.classList.toggle("on",x.id==="v-"+v));
+  document.body.classList.toggle("co-mode",v==="checkout");
+  if(v==="checkout"&&typeof setupPayments==="function")setupPayments();
+  document.getElementById("countbar").style.display=(v==="checkout"||v==="done"||v==="cart"||v==="rules")?"none":"";
+  window.scrollTo(0,0);
+}
+function setEnterTab(tab){
+  document.querySelectorAll("[data-etab]").forEach(b=>b.setAttribute("aria-selected",b.dataset.etab===tab));
+  document.querySelectorAll("[data-epanel]").forEach(p=>p.hidden=p.dataset.epanel!==tab);
+}
+
+document.addEventListener("click",e=>{
+  const g=e.target.closest("[data-go]");
+  if(g){e.preventDefault();go(g.dataset.go);if(g.hasAttribute("data-postal"))setEnterTab("postal");return}
+  const a=e.target.closest("[data-add]");
+  if(a){const id=a.dataset.add;
+    const isSub=ALL[id].type==="sub";
+    const mixed=Object.keys(cart).some(k=>ALL[k].type!==ALL[id].type);
+    const addFn=()=>{if(isSub){cart={};cart[id]=1}else{SUBS.forEach(s=>delete cart[s.id]);cart[id]=(cart[id]||0)+1}};
+    if(wouldExceed(addFn)){limitMsg();return}
+    addFn();
+    if(mixed)setTimeout(()=>toast(isSub?"Subscriptions are checked out on their own, so we've replaced your bundles.":"Bundles are checked out separately from subscriptions, so we've removed the subscription."),60);
+    renderCart();if(!document.getElementById("v-cart").classList.contains("on"))go("cart");else toast("Added to your basket");return}
+  const q=e.target.closest("[data-q]");
+  if(q){const id=q.dataset.q;if(+q.dataset.d>0&&wouldExceed(()=>cart[id]++)){limitMsg();return}cart[id]+=+q.dataset.d;if(cart[id]<=0)delete cart[id];renderCart();return}
+  const r=e.target.closest("[data-rm]");
+  if(r){delete cart[r.dataset.rm];renderCart();return}
+  const u=e.target.closest("[data-up]");
+  if(u){const id=u.dataset.up,up=nextUp(id);if(wouldExceed(()=>{cart[id]--;if(cart[id]<=0)delete cart[id];cart[up.id]=(cart[up.id]||0)+1})){limitMsg();return}cart[id]--;if(cart[id]<=0)delete cart[id];cart[up.id]=(cart[up.id]||0)+1;renderCart();toast(`Upgraded to ${up.entries} entries`);return}
+  if(e.target.closest("[data-checkout]")){if(totals().count)go("checkout");return}
+  const et=e.target.closest("[data-etab]");if(et){setEnterTab(et.dataset.etab);return}
+  const pt=e.target.closest("[data-ptab]");
+  if(pt){document.querySelectorAll("[data-ptab]").forEach(b=>b.setAttribute("aria-selected",b===pt));document.querySelectorAll("[data-ppanel]").forEach(p=>p.hidden=p.dataset.ppanel!==pt.dataset.ptab);return}
+  if(e.target.closest("[data-back]")){go(prevView);return}
+  const xp=e.target.closest("[data-express]");if(xp){toast(`${xp.dataset.express||"Express pay"} connects once payments are set up`);return}
+});
+document.getElementById("openCart").onclick=openCart;
+
+function validateForm(){
+  const f=document.getElementById("coForm");let ok=true;
+  f.querySelectorAll("input[required]").forEach(i=>{
+    const bad=i.type==="checkbox"?!i.checked:!i.value.trim()||(i.type==="email"&&!/^\S+@\S+\.\S+$/.test(i.value));
+    i.classList.toggle("err",bad);if(bad)ok=false});
+  if(f.dob.value&&(Date.now()-new Date(f.dob.value))/31557600000<18){f.dob.classList.add("err");ok=false}
+  if(!totals().count){ok=false;toast("Your basket is empty")}
+  const err=document.getElementById("formErr");err.style.display=ok?"none":"block";
+  if(!ok){const first=f.querySelector(".err");if(first)first.scrollIntoView({block:"center",behavior:"smooth"})}
+  return ok;
+}
+document.getElementById("coForm").addEventListener("submit",e=>{
+  e.preventDefault();
+  if(stripe&&elements){pay(false);return}
+  if(!validateForm())return;
+  // Demo mode (no Stripe key yet): simulate a completed order
+  const f=e.target,t=totals();
+  rememberOrder("DEMO-"+Math.floor(100000+Math.random()*900000),f.fullname.value);
+  orderDone();
+});
+document.getElementById("coForm").addEventListener("input",e=>{if(e.target.classList.contains("err"))e.target.classList.remove("err")});
+
+/* ================= PAYMENTS (Stripe) =================
+   Put ONLY the publishable key here (starts with pk_live_ or pk_test_).
+   The secret key (sk_...) never goes in this file: add it in Vercel →
+   Project → Settings → Environment Variables as STRIPE_SECRET_KEY.        */
+const STRIPE_PUBLISHABLE_KEY="";
+const API_BASE="/api";
+let stripe=null,elements=null,payEl=null,xpEl=null,payMode=null,paying=false;
+try{if(window.Stripe&&STRIPE_PUBLISHABLE_KEY.startsWith("pk_"))stripe=window.Stripe(STRIPE_PUBLISHABLE_KEY)}catch(e){stripe=null}
+const cartMode=()=>Object.keys(cart).some(id=>ALL[id].type==="sub")?"subscription":"payment";
+const pence=n=>Math.round(n*100);
+
+function updateSubNote(){
+  const n=document.getElementById("subNote");if(!n)return;
+  const id=Object.keys(cart).find(k=>ALL[k].type==="sub");
+  if(!id){n.hidden=true;return}
+  n.hidden=false;n.textContent=`You'll be charged £${ALL[id].price.toFixed(2)} today and then every month until you cancel. Cancel any time.`;
+}
+function setupPayments(){
+  updateSubNote();
+  if(!stripe)return;
+  const t=totals();if(!t.count)return;
+  const mode=cartMode(),amount=pence(t.total);
+  if(elements&&mode===payMode){elements.update({amount});return}
+  if(payEl){payEl.destroy();payEl=null}
+  if(xpEl){xpEl.destroy();xpEl=null}
+  payMode=mode;
+  elements=stripe.elements({mode,amount,currency:"gbp",appearance:{theme:"stripe",variables:{
+    colorPrimary:"#14213D",colorText:"#14213D",colorTextSecondary:"#5B6782",colorDanger:"#C0392B",
+    fontFamily:"Manrope, Segoe UI, system-ui, sans-serif",borderRadius:"10px"}},
+    fonts:[{cssSrc:"https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&display=swap"}]});
+  const mount=document.getElementById("payment-element");mount.classList.remove("pay-mount");mount.textContent="";
+  payEl=elements.create("payment",{layout:"tabs",fields:{billingDetails:{name:"never",email:"never",phone:"never",address:"never"}}});
+  payEl.mount("#payment-element");
+  document.querySelector(".xp-btns").hidden=true;
+  xpEl=elements.create("expressCheckout",{buttonHeight:46,buttonType:{applePay:"buy",googlePay:"buy",paypal:"paypal"}});
+  xpEl.mount("#express-checkout-element");
+  xpEl.on("ready",({availablePaymentMethods})=>{
+    const any=!!availablePaymentMethods&&Object.values(availablePaymentMethods).some(Boolean);
+    document.querySelector(".xp").hidden=!any;
+  });
+  xpEl.on("click",ev=>{
+    if(!validateForm()){document.getElementById("formErr").textContent="Fill in your details below first, then tap the button again.";return}
+    ev.resolve();
+  });
+  xpEl.on("confirm",()=>pay(true));
+}
+function customerData(){
+  const f=document.getElementById("coForm");const v=n=>(f.elements[n]&&f.elements[n].value||"").trim();
+  return{name:v("fullname"),email:v("email"),phone:v("phone"),dob:v("dob"),
+    address:{line1:v("addr1"),line2:v("addr2"),city:v("city"),county:v("county"),postcode:v("postcode"),country:"GB"},
+    ageConfirmed:f.elements.age.checked,termsAccepted:f.elements.terms.checked,marketing:f.elements.news.checked};
+}
+function rememberOrder(ref,name){
+  const t=totals();
+  try{localStorage.setItem("lastOrder",JSON.stringify({ref,entries:t.ent,name:(name||"").trim().split(/\s+/)[0]}))}catch(e){}
+}
+function orderDone(){
+  let o={};try{o=JSON.parse(localStorage.getItem("lastOrder")||"{}")||{}}catch(e){}
+  document.getElementById("doneMsg").textContent=o.entries?`${Number(o.entries).toLocaleString()} entries confirmed${o.name?` for ${o.name}`:""}.`:"Your entries are confirmed.";
+  document.getElementById("doneRef").textContent="Order "+(o.ref||"—");
+  cart={};renderCart();document.getElementById("coForm").reset();go("done");
+}
+function showPayError(msg){const p=document.getElementById("payErr");p.textContent=msg;p.hidden=false;p.scrollIntoView({block:"center",behavior:"smooth"})}
+function setPayBusy(b){
+  const btn=document.getElementById("payBtn"),l=document.getElementById("payBtnLabel");
+  btn.disabled=b;l.textContent=b?"Processing…":`Complete entry ${gbp(totals().total)}`;
+}
+async function pay(express){
+  if(paying||!elements)return;
+  document.getElementById("payErr").hidden=true;
+  if(!validateForm())return;
+  paying=true;setPayBusy(true);
+  try{
+    const {error:submitError}=await elements.submit();
+    if(submitError)throw submitError;
+    const c=customerData();
+    const r=await fetch(`${API_BASE}/${payMode==="subscription"?"create-subscription":"create-payment-intent"}`,{
+      method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({cart,customer:c})});
+    const data=await r.json().catch(()=>({}));
+    if(!r.ok||!data.clientSecret)throw new Error(data.error||"We couldn't start the payment. Please try again.");
+    rememberOrder(data.reference,c.name);
+    const params={elements,clientSecret:data.clientSecret,redirect:"if_required",
+      confirmParams:{return_url:location.origin+location.pathname,receipt_email:c.email}};
+    if(!express)params.confirmParams.payment_method_data={billing_details:{name:c.name,email:c.email,phone:c.phone,
+      address:{line1:c.address.line1,line2:c.address.line2,city:c.address.city,state:c.address.county,postal_code:c.address.postcode,country:"GB"}}};
+    const {error,paymentIntent}=await stripe.confirmPayment(params);
+    if(error)throw error;
+    if(paymentIntent&&["succeeded","processing"].includes(paymentIntent.status))orderDone();
+  }catch(err){showPayError(err&&err.message?err.message:"Payment failed. Please check your details and try again.")}
+  finally{paying=false;setPayBusy(false)}
+}
+// Back from a redirect payment method (e.g. PayPal)
+(function(){
+  const q=new URLSearchParams(location.search),secret=q.get("payment_intent_client_secret");
+  if(!secret||!stripe)return;
+  history.replaceState(null,"",location.pathname);
+  stripe.retrievePaymentIntent(secret).then(({paymentIntent})=>{
+    if(paymentIntent&&["succeeded","processing"].includes(paymentIntent.status))orderDone();
+    else{go("checkout");showPayError("The payment wasn't completed. Please try again.")}
+  });
+})();
+
+// countdown to placeholder closing date
+const close=new Date("2026-12-26T23:59:59+00:00");
+const eb=new Date("2026-12-24T23:59:59+00:00");
+function tick(){const d=Math.max(0,close-new Date());const days=Math.floor(d/864e5),h=Math.floor(d%864e5/36e5),m=Math.floor(d%36e5/6e4);document.getElementById("cd").textContent=`${days}d ${h}h ${m}m`;
+  const e=Math.max(0,eb-new Date());document.getElementById("ebD").textContent=Math.floor(e/864e5);document.getElementById("ebH").textContent=Math.floor(e%864e5/36e5);document.getElementById("ebM").textContent=Math.floor(e%36e5/6e4)}
+tick();setInterval(tick,30000);
+
+renderBundles();renderCart();
+document.getElementById("porscheThumb").src=document.getElementById("porscheImg").src;
+const GALLERY=["HERO", "assets/photo-04.jpg", "assets/photo-05.jpg", "assets/photo-06.jpg", "assets/photo-07.jpg", "assets/photo-08.jpg", "assets/photo-09.jpg", "assets/photo-10.jpg", "assets/photo-11.jpg", "assets/photo-12.jpg", "assets/photo-13.jpg", "assets/photo-14.jpg", "assets/photo-15.jpg", "assets/photo-16.jpg", "assets/photo-17.jpg", "assets/photo-18.jpg", "assets/photo-19.jpg", "assets/photo-20.jpg", "assets/photo-21.jpg"];
+(function(){
+  const heroEl=document.getElementById("hero"),hv=document.getElementById("heroVid");
+  const heroSrc=document.getElementById("heroImg").src;const imgs=GALLERY.map(x=>x==="HERO"?heroSrc:x);
+  let i=0;const main=document.getElementById("galImg"),cnt=document.getElementById("galCount"),st=document.getElementById("stage");
+  function show(n){i=(n+imgs.length)%imgs.length;main.src=imgs[i];main.alt=`Photo ${i+1} of ${imgs.length} of the prize house`;cnt.textContent=`${i+1} / ${imgs.length}`;
+    const nx=new Image();nx.src=imgs[(i+1)%imgs.length];}
+  document.getElementById("galPrev").onclick=()=>show(i-1);
+  document.getElementById("galNext").onclick=()=>show(i+1);
+  st.addEventListener("keydown",e=>{if(e.key==="ArrowLeft")show(i-1);if(e.key==="ArrowRight")show(i+1)});
+  let x0=null;
+  let y0=null;st.addEventListener("touchstart",e=>{x0=e.touches[0].clientX;y0=e.touches[0].clientY},{passive:true});
+  st.addEventListener("touchend",e=>{if(x0===null)return;const dx=e.changedTouches[0].clientX-x0,dy=e.changedTouches[0].clientY-y0;if(Math.abs(dx)>40&&Math.abs(dx)>Math.abs(dy))show(dx<0?i+1:i-1);x0=null},{passive:true});
+  show(0);
+    function mode(m){heroEl.dataset.mode=m;
+    document.querySelectorAll("[data-jump]").forEach(b=>b.classList.toggle("on",b.dataset.jump===m));
+    if(m==="tour")playHero();else hv.pause();
+    if(m==="gallery")st.focus({preventScroll:true});}
+  document.querySelectorAll("[data-jump]").forEach(b=>b.addEventListener("click",()=>mode(b.dataset.jump)));
+  function playHero(){hv.muted=true;const p=hv.play();if(p)p.catch(()=>{});}
+  ["loadeddata","canplay"].forEach(ev=>hv.addEventListener(ev,()=>{if(heroEl.dataset.mode==="tour"&&document.getElementById("v-prize").classList.contains("on")&&hv.paused)playHero()}));
+  document.addEventListener("visibilitychange",()=>{if(!document.hidden&&heroEl.dataset.mode==="tour"&&document.getElementById("v-prize").classList.contains("on"))playHero()});
+  ["pointerdown","touchstart","scroll"].forEach(ev=>window.addEventListener(ev,()=>{if(heroEl.dataset.mode==="tour"&&hv.paused&&document.getElementById("v-prize").classList.contains("on"))playHero()},{once:true,passive:true}));
+  playHero();
+  window.heroMode=mode;
+})();
+(function(){const heroSrc=document.getElementById("heroImg").src;const pick=[8,4,16,1].map(k=>GALLERY[k]==="HERO"?heroSrc:GALLERY[k]);
+  const m=document.getElementById("aboutMedia");const alts=["Drawing room with fireplace","Kitchen and family room","Principal bedroom","Rear of the house and pool at dusk"];
+  m.innerHTML=pick.map((src,k)=>`<img src="${src}" alt="${alts[k]}" loading="lazy" decoding="async" class="${k?"":"on"}">`).join("")+`<div class="about-dots">${pick.map((_,k)=>`<button aria-label="Photo ${k+1}" aria-current="${k===0}"></button>`).join("")}</div>`;
+  const imgs=m.querySelectorAll("img"),dots=m.querySelectorAll(".about-dots button");let i=0,t;
+  function show(n){i=n%imgs.length;imgs.forEach((im,k)=>im.classList.toggle("on",k===i));dots.forEach((d,k)=>d.setAttribute("aria-current",k===i))}
+  function loop(){clearInterval(t);t=setInterval(()=>show(i+1),4500)}
+  dots.forEach((d,k)=>d.onclick=()=>{show(k);loop()});loop();
+  let x0=null,y0=null;
+  m.addEventListener("touchstart",e=>{x0=e.touches[0].clientX;y0=e.touches[0].clientY},{passive:true});
+  m.addEventListener("touchend",e=>{if(x0===null)return;const dx=e.changedTouches[0].clientX-x0,dy=e.changedTouches[0].clientY-y0;
+    if(Math.abs(dx)>40&&Math.abs(dx)>Math.abs(dy)){show((i+(dx<0?1:-1)+imgs.length)%imgs.length);loop()}x0=null},{passive:true});
+})();
+if(location.hash==="#enter")go("enter");if(location.hash==="#cart")go("cart");if(location.hash==="#rules")go("rules");
+</script>
+</body>
+</html>

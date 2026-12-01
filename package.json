@@ -1,0 +1,9 @@
+{
+  "name": "dreamworth-site",
+  "private": true,
+  "description": "Dreamworth prize draw website with Stripe checkout (Vercel)",
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "stripe": "^14.25.0"
+  }
+}
